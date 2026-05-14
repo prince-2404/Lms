@@ -1,0 +1,25 @@
+import React from 'react'
+import Navbar from '../../components/student/Navbar'
+import Hero from '../../components/student/Hero'
+import SearchBar from '../../components/student/SearchBar'
+import Compaines from '../../components/student/Compaines'
+import CoursesSection from '../../components/student/CoursesSection'
+import Footer from '../../components/student/Footer'
+import TestimonialSection from '../../components/student/TestimonialSection'
+import CallToAction from '../../components/student/CallToAction'
+
+
+const Home = () => {
+  return (
+    <div className='flex flex-col items-center space-y-7 text-center'>
+      <Hero/>
+      <Compaines/>
+      <CoursesSection/>
+      <TestimonialSection/>
+      <CallToAction/>
+      <Footer/>
+    </div>
+  )
+}
+
+export default Home
